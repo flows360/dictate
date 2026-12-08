@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Dictate (sandbox) - Flows360</title>
+<style>
+  :root { --ink:#0f172a; --muted:#64748b; --line:#e2e8f0; --accent:#2563eb; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:#f8fafc; }
+  main { max-width:720px; margin:0 auto; padding:56px 24px; }
+  .tag { display:inline-block; font-size:12px; font-weight:600; letter-spacing:.04em; text-transform:uppercase; color:#b45309; background:#fef3c7; padding:4px 10px; border-radius:999px; }
+  h1 { font-size:36px; margin:16px 0 8px; }
+  p.lead { color:var(--muted); font-size:18px; margin:0 0 32px; }
+  .grid { display:grid; gap:12px; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); }
+  a.card { display:block; text-decoration:none; color:inherit; background:#fff; border:1px solid var(--line); border-radius:12px; padding:20px; }
+  a.card:hover { border-color:var(--accent); }
+  a.card strong { display:block; font-size:17px; margin-bottom:4px; }
+  a.card span { color:var(--muted); font-size:14px; }
+  h2 { font-size:18px; margin:40px 0 8px; }
+  ol { color:#334155; line-height:1.6; padding-left:20px; }
+  footer { margin-top:48px; color:var(--muted); font-size:13px; border-top:1px solid var(--line); padding-top:16px; }
+</style>
+</head>
+<body>
+<main>
+  <span class="tag">Sandbox - internal test builds</span>
+  <h1>Dictate</h1>
+  <p class="lead">Press a shortcut, speak, and your words appear where you type. Runs on your computer.</p>
+
+  <div class="grid">
+    <a class="card" href="https://github.com/flows360/dictate/releases/latest"><strong>Mac</strong><span>Apple silicon and Intel (.dmg)</span></a>
+    <a class="card" href="https://github.com/flows360/dictate/releases/latest"><strong>Windows</strong><span>Installer (.exe / .msi)</span></a>
+    <a class="card" href="https://github.com/flows360/dictate/releases/latest"><strong>Linux</strong><span>.deb, .rpm, AppImage</span></a>
+  </div>
+
+  <h2>First time on a Mac</h2>
+  <ol>
+    <li>Open the .dmg and drag Dictate into Applications.</li>
+    <li>Sandbox builds are not signed yet. If macOS blocks it, open System Settings, Privacy &amp; Security, and click Open Anyway.</li>
+    <li>Allow Microphone and Accessibility when asked.</li>
+  </ol>
+
+  <h2>First time on Windows</h2>
+  <ol>
+    <li>Run the installer. If you see "Windows protected your PC", click More info, then Run anyway.</li>
+    <li>Allow the microphone when asked.</li>
+  </ol>
+
+  <footer>Flows360 internal sandbox. Based on Handy by CJ Pais (MIT licence).</footer>
+</main>
+</body>
+</html>
